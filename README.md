@@ -8,7 +8,7 @@
     <a href="https://github.com/Vallurikeerthiram"><img src="https://img.shields.io/badge/GitHub-Vallurikeerthiram-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/valluri-keerthi-ram-503576216"><img src="https://img.shields.io/badge/LinkedIn-Valluri_Keerthi_Ram-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://orcid.org/0009-0000-5416-1406"><img src="https://img.shields.io/badge/ORCID-0009--0000--5416--1406-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-    <a href="mailto:vallurikeerthiram.desk@gmail.com"><img src="https://img.shields.io/badge/Email-vallurikeerthiram.desk@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:keerthiramvalluri@gmail.com"><img src="https://img.shields.io/badge/Email-keerthiramvalluri@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
@@ -137,7 +137,7 @@
 - **LinkedIn**: [linkedin.com/in/valluri-keerthi-ram-503576216](https://www.linkedin.com/in/valluri-keerthi-ram-503576216)
 - **GitHub**: [github.com/Vallurikeerthiram](https://github.com/Vallurikeerthiram)
 - **ORCID**: [0009-0000-5416-1406](https://orcid.org/0009-0000-5416-1406)
-- **Email**: [vallurikeerthiram.desk@gmail.com](mailto:vallurikeerthiram.desk@gmail.com)
+- **Email**: [keerthiramvalluri@gmail.com](mailto:keerthiramvalluri@gmail.com)
 - **Location**: Amrita School of Engineering, Bengaluru, India
 
 <div align="center">
