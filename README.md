@@ -100,9 +100,13 @@
 > - Developed a high-performance university portal to showcase the research output, dataset repositories, and publications of the Eye Tracking and Computer Vision Lab.
 > - `Web Development` `Frontend Architecture` `Data Management`
 
-> **Emotion & Sentiment Detection in Telugu Text** `[AUG 2025 - NOV 2025]`
+> **[Emotion & Sentiment Detection in Telugu Text](https://ieeexplore.ieee.org/document/11527911/)** `[AUG 2025 - NOV 2025]`
 > - Fine-tuned multilingual transformers (XLM-RoBERTa) to simultaneously detect emotion and sentiment in Telugu. Addressed severe class imbalance via translation and back-translation, achieving an **F1-Score of 0.784**.
 > - `Transformers` `NLP` `Deep Learning` `Multilingual`
+
+> **[Groundwater Level Prediction](https://ieeexplore.ieee.org/document/11502929)** `[AUG 2025 - NOV 2025]`
+> - Analyzed meteorological data for semi-arid North-Western India to predict groundwater levels from pre/post-monsoon rainfall data across multi-decade records.
+> - `Forecasting` `Machine Learning` `Data Science`
 
 > **Adaptive Hydration Prediction** `[AUG 2025 - NOV 2025]`
 > - Utilized Deep Learning and **Physics-Informed Neural Networks (PINNs)** on data aggregated from Garmin Venu smartwatches and connected water bottles to predict hydration needs based on physical activity.
