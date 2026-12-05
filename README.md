@@ -70,11 +70,21 @@
 > - Achieved a **0.96 BERTScore**, competing head-on with local LLMs (Gemma 4e2b, Qwen 3.5 4B, DeepSeek R1 32b) at a fraction of the parameter count. Handles OCR-induced error simulations.
 > - `NLP` `Sequence Tagging` `PyTorch` `Transformers` `BERTScore`
 
+> **[Zero-Trust P2P File Sharing Network](https://github.com/Vallurikeerthiram/zero-trust-p2p-network)** `[SEP 2026 - DEC 2026]`
+> - Engineered a decentralized peer-to-peer file sharing system in Python with RFC 6962 domain-separated Merkle tree chunk verification, RSA-PSS signed wire framing, and SQLite-backed peer reputation and quarantine.
+> - Implemented dual-mode hybrid discovery (LAN UDP `50050` broadcast + WAN RFC 5389 STUN & HTTP bootstrap tracker) and a real-time Streamlit transfer dashboard backed by **739 passing pytest cases**.
+> - `Python` `Distributed Systems` `Cryptography` `Streamlit` `P2P Networking`
+
+> **[US Traffic Accident Severity Analysis (Apache Spark)](https://github.com/Vallurikeerthiram/mmds-us-accidents-spark)** `[NOV 2026 - DEC 2026]`
+> - Built an end-to-end distributed big data pipeline on **7.73M US accident records** (3.55M validated Snappy Parquet records) using Apache Spark 4.2, Spark SQL, and PySpark MLlib.
+> - Engineered a 60+ feature zero-leakage pre-incident model suite with validation-set threshold calibration, achieving **0.8709 ROC-AUC** and **85.46% F1-Score** with XGBoost in predicting catastrophic Severity 4 traffic disruption.
+> - `Apache Spark` `PySpark` `Spark SQL` `MLlib` `XGBoost` `LightGBM`
+
 > **CT to MRI Translation** `[JUL 2026 - PRESENT]`
 > - Medical image-to-image translation converting CT scans into high-contrast MRI scans using advanced generative computer vision techniques.
 > - `Computer Vision` `Deep Learning` `Medical Imaging`
 
-> **Weight-Aware Elevator Optimization** `[OCT 2024 - NOV 2024]`
+> **[Weight-Aware Elevator Optimization](https://github.com/Vallurikeerthiram/Weight-Aware-Lift-Management)** `[OCT 2024 - NOV 2024]`
 > - Designed an optimization algorithm integrating real-time mass constraints to prevent full elevator cabins from stopping unnecessarily. Interfaces with weight and camera sensors.
 > - `Algorithms` `PyQt5` `Systems Engineering` `Optimization`
 
@@ -86,7 +96,7 @@
 > - Developed a university management module facilitating preference-based course selection for faculty, enabling automated conflict resolution and workload balancing.
 > - `Platform Architecture` `Algorithms` `Database Systems`
 
-> **Eye Tracking & CV Lab Portal** `[MAY 2024 - AUG 2024]`
+> **[Eye Tracking & CV Lab Portal](http://web-blr.amrita.edu/track/pages/)** `[MAY 2024 - AUG 2024]`
 > - Developed a high-performance university portal to showcase the research output, dataset repositories, and publications of the Eye Tracking and Computer Vision Lab.
 > - `Web Development` `Frontend Architecture` `Data Management`
 
