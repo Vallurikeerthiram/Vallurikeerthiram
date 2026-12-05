@@ -37,31 +37,27 @@
 
 ### 🔬 PUBLISHED & IN-PRESS RESEARCH
 
-1. **Breaking the Continuum: Automatic Word Segmentation for Scriptio Continua Languages**  
-   *International Conference on Information Technology, Control, and Electrical Engineering (IITCEE, 2027) • First Author (In Press)*  
-   > High-efficiency transformer and sequence-tagging framework for unspaced ancient text segmentation competing with LLMs at a fraction of compute.
-
-2. **Deep Computer Vision Approaches for Brain CT-to-MR Image Synthesis in Cross-Modality Medical Imaging**  
+1. **Deep Computer Vision Approaches for Brain CT-to-MR Image Synthesis in Cross-Modality Medical Imaging**  
    *International Conference on Futuristic Trends in Networks and Computing Technologies (FTNCT, 2026) • First Author (In Press)*  
    > Generative cross-modality synthesis translating low-contrast CT scans into high-contrast MR images.
 
-3. **[Elevator Optimization With Real-World Constraint: Weight-Aware Algorithm](https://adrjournalshouse.com/index.php/engineering-design-analysis/article/view/2681)**  
+2. **[Elevator Optimization With Real-World Constraint: Weight-Aware Algorithm](https://adrjournalshouse.com/index.php/engineering-design-analysis/article/view/2681)**  
    *Journal of Engineering Design and Analysis (Vol. 9 No. 1, 2026) • First Author*  
    > Novel dispatching algorithms integrating real-time load constraints and sensory telemetry to optimize multi-elevator transit.
 
-4. **[Emotion and Sentiment Detection in Telugu Text Using Multilingual Transformer Models](https://ieeexplore.ieee.org/document/11527911/)**  
+3. **[Emotion and Sentiment Detection in Telugu Text Using Multilingual Transformer Models](https://ieeexplore.ieee.org/document/11527911/)**  
    *IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS, 2026) • First Author*  
    > Multilingual transformer fine-tuning (XLM-RoBERTa) for low-resource Indian languages using back-translation ETL for class imbalance (F1-Score: 0.784).
 
-5. **[Prediction of Groundwater Level for Semi-Arid North-Western India Using Rainfall and Groundwater Data: A Comparative Analysis](https://ieeexplore.ieee.org/document/11502929)**  
+4. **[Prediction of Groundwater Level for Semi-Arid North-Western India Using Rainfall and Groundwater Data: A Comparative Analysis](https://ieeexplore.ieee.org/document/11502929)**  
    *IEEE 7th International Conference on Computational Intelligence and Networks (CINE, 2026) • First Author*  
    > Machine learning meteorological forecasting framework for pre/post-monsoon groundwater prediction across multi-decade data.
 
-6. **[Crypto Trading Platform Using Probability for Scalping and Compounding](https://ieeexplore.ieee.org/document/11583560)**  
+5. **[Crypto Trading Platform Using Probability for Scalping and Compounding](https://ieeexplore.ieee.org/document/11583560)**  
    *IEEE International Conference on Computing Theory and Wireless Communications (ICCTWC, 2026) • First Author*  
    > Mathematical compounding and probabilistic forecasting models for scalping highly volatile cryptocurrency markets.
 
-7. **[Enhancing Cyber Threat Intelligence Using Latent Dirichlet Allocation (LDA)](https://ieeexplore.ieee.org/document/11280282)**  
+6. **[Enhancing Cyber Threat Intelligence Using Latent Dirichlet Allocation (LDA)](https://ieeexplore.ieee.org/document/11280282)**  
    *IEEE 1st International Conference on Intelligent Computing and Communication Systems (CICCS, 2025) • Co-Author*  
    > Unsupervised topic modeling on large-scale vulnerability disclosures for proactive cyber threat defense.
 
@@ -99,7 +95,7 @@
 > - `Transformers` `NLP` `Deep Learning` `Multilingual`
 
 > **Adaptive Hydration Prediction** `[AUG 2025 - NOV 2025]`
-> - Utilized Deep Learning and **Physics-Informed Neural Networks (PINNs)** on telemetry aggregated from Garmin Venu smartwatches and connected water bottles to predict hydration needs based on physical activity.
+> - Utilized Deep Learning and **Physics-Informed Neural Networks (PINNs)** on data aggregated from Garmin Venu smartwatches and connected water bottles to predict hydration needs based on physical activity.
 > - `PINNs` `Deep Learning` `Smart Sensors` `Time Series`
 
 > **[Probability-Based Crypto Trading Tool](https://github.com/Vallurikeerthiram/Probability-Based-Crypto-For-Scalping-and-Compounding)** `[JAN 2025 - MAY 2025]`
